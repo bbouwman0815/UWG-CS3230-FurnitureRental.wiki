@@ -7,7 +7,7 @@ Brian Bouwman :: email: bbouwma1@my.westga.edu &
 Austin Snyder :: email: asnyder5@my.westga.edu
 
 Product Backlog:
-https://drive.google.com/file/d/1TYVq9PhW7fvyF8GVArcIfFn6T-nn30Lo/view?usp=sharing
+https://docs.google.com/document/d/19WaO26_S3bwzNRXOnY_i2N4rDRVpmDr7jTYkZt6NktU/edit
 
 ERD and Relational Schema:
 https://drive.google.com/file/d/1Zaeesf9Ba_jE3sNf-jb2jkjDDnputtVI/view?usp=sharing
