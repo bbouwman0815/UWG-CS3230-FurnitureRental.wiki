@@ -8,3 +8,6 @@ Austin Snyder :: email: asnyder5@my.westga.edu
 
 Product Backlog:
 https://drive.google.com/file/d/1TYVq9PhW7fvyF8GVArcIfFn6T-nn30Lo/view?usp=sharing
+
+ERD and Relational Schema:
+https://drive.google.com/file/d/1Zaeesf9Ba_jE3sNf-jb2jkjDDnputtVI/view?usp=sharing
